@@ -1,0 +1,27 @@
+body{font-family:Arial;background:#f5f5f5;margin:0}
+
+header{background:linear-gradient(135deg,#667eea,#764ba2);color:white;text-align:center;padding:20px}
+
+.search-container{margin-top:10px;position:relative}
+#search-input{width:80%;padding:8px;border-radius:6px;border:none}
+#clear-search{position:absolute;right:10%;top:2px;border:none;background:none;color:red;cursor:pointer}
+
+.controls{background:white;padding:10px;margin:10px;border-radius:8px}
+
+.button-group{margin:5px 0}
+button{padding:6px 10px;margin:3px;border:2px solid #667eea;background:white;color:#667eea;border-radius:5px;cursor:pointer}
+button.active{background:#667eea;color:white}
+
+#recipe-count{text-align:center;margin:10px}
+
+#recipe-container{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+
+.recipe-card{position:relative;background:white;width:300px;padding:12px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+
+.favorite-btn{position:absolute;top:10px;right:10px;border:none;background:none;font-size:20px;cursor:pointer}
+
+.steps-container,.ingredients-container{display:none;background:#eef;padding:8px;margin-top:8px;border-radius:5px}
+.visible{display:block}
+
+.steps-list{padding-left:18px}
+.substeps-list{padding-left:18px;color:#555}
